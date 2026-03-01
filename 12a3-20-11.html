@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tri Ân Thầy Cô 20/11</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            text-align: center;
+            color: #333;
+        }
+
+        header {
+            background: #d63384;
+            color: white;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin: 0;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            max-width: 700px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .class-photo {
+            width: 100%;
+            border-radius: 15px;
+            margin-top: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background: #d63384;
+            color: white;
+            padding: 15px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background: #ff6f61;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #e63946;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌸 Chúc Mừng Ngày Nhà Giáo Việt Nam 20/11 🌸</h1>
+    <p>Tri ân những người lái đò thầm lặng</p>
+</header>
+
+<section>
+
+    <div class="card">
+        <h2>📸 Ảnh Tập Thể Lớp</h2>
+        <img src="tap-the-lop.jpg" alt="Ảnh tập thể lớp" class="class-photo">
+    </div>
+
+    <div class="card">
+        <h2>💖 Lời Tri Ân</h2>
+        <p>
+            Nhân ngày 20/11, chúng em xin gửi tới thầy cô lời chúc sức khỏe,
+            hạnh phúc và thành công. Cảm ơn thầy cô đã luôn tận tâm dạy dỗ,
+            truyền đạt kiến thức và dìu dắt chúng em trên con đường trưởng thành.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🌷 Lời Chúc</h2>
+        <p>
+            Chúc thầy cô luôn mạnh khỏe, tràn đầy nhiệt huyết,
+            tiếp tục chắp cánh ước mơ cho nhiều thế hệ học sinh!
+        </p>
+    </div>
+
+    <button onclick="hienThiLoiChuc()">Bấm để nhận lời chúc đặc biệt 🎁</button>
+    <p id="loiChuc"></p>
+
+</section>
+
+<footer>
+    © 2026 - Trang web tri ân thầy cô | Lớp chúng em ❤️
+</footer>
+
+<script>
+    function hienThiLoiChuc() {
+        document.getElementById("loiChuc").innerHTML =
+        "🌟 Thầy cô mãi là ánh sáng soi đường cho chúng em! 🌟";
+    }
+</script>
+
+</body>
+</html>
